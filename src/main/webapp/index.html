@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion Centre de Formation</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>📚 Centre de Formation</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-page="dashboard">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-text">Tableau de bord</span>
+                </a>
+                <a href="#" class="nav-item" data-page="trainers">
+                    <span class="nav-icon">👨‍🏫</span>
+                    <span class="nav-text">Formateurs</span>
+                </a>
+                <a href="#" class="nav-item" data-page="students">
+                    <span class="nav-icon">👨‍🎓</span>
+                    <span class="nav-text">Étudiants</span>
+                </a>
+                <a href="#" class="nav-item" data-page="rooms">
+                    <span class="nav-icon">🏛️</span>
+                    <span class="nav-text">Salles</span>
+                </a>
+                <a href="#" class="nav-item" data-page="materials">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-text">Matériel</span>
+                </a>
+                <a href="#" class="nav-item" data-page="sessions">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-text">Sessions</span>
+                </a>
+                <a href="#" class="nav-item" data-page="schedule">
+                    <span class="nav-icon">📅</span>
+                    <span class="nav-text">Planning</span>
+                </a>
+                <a href="#" class="nav-item" data-page="statistics">
+                    <span class="nav-icon">📈</span>
+                    <span class="nav-text">Statistiques</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div id="content-area">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal Container -->
+    <div id="modal-container"></div>
+
+    <!-- Notification Container -->
+    <div id="notification-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
